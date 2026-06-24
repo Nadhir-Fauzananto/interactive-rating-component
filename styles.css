@@ -1,0 +1,198 @@
+* {
+    box-sizing: border-box;
+        margin: 0;
+    padding: 0;
+}
+
+:root {
+    --color-orange: 25, 97%, 53%;
+
+    --color-white: 0, 100%, 100%;
+    --color-grey-500: 217, 12%, 63%;
+    --color-grey-900: 213, 19%, 18%;
+    --color-grey-950: 216, 12%, 8%;
+}
+
+body {
+    font-family: "Overpass", sans-serif;
+    color: hsl(var(--color-white));
+    background-color: hsl(var(--color-grey-950));
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+li {
+    list-style: none;
+}
+
+.hidden {
+    display: none !important;
+}
+
+main {
+    background-color: hsl(var(--color-grey-900));
+    width: 80vw;
+    max-width: 350px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem 1.25rem;
+    border-radius: 10px;
+}
+/* --- */
+/* rating section */
+/* --- */
+.rating-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.star-icon-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    background-color: hsl(var(--color-grey-500), 0.1);
+    border-radius: 50%;
+}
+
+.star-icon {
+    width: 12px;
+}
+/* rating section - text */
+.text-rating-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem
+}
+.text-rating-container h1 {
+    font-size: 1.5rem;
+    letter-spacing: 0.7px;
+}
+
+.text-rating-container p {
+    font-size: 0.8rem;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    line-height: 1.7em;
+    color: hsl(var(--color-white), 0.6);
+}
+
+/* rating section - numbers */
+.rating-num-list {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rating-num {
+    color: hsl(var(--color-white), 0.6);
+}
+
+.rating-num-btn {
+    color: inherit;
+    font-family: inherit;
+    font-size: 0.8rem;
+    font-weight: 600;
+    background-color: hsl(var(--color-grey-500), 0.1);
+    padding: 1rem;
+    aspect-ratio: 1;
+    line-height: 0;
+    overflow: hidden;
+    border: none;
+    border-radius: 50%;
+    font-variant-numeric: tabular-nums;
+    cursor: pointer;
+}
+
+.rating-num-btn:hover, .rating-num-btn:focus {
+    outline: 2px solid hsl(var(--color-grey-500));
+    background-color: hsl(var(--color-orange));
+    color: hsl(var(--color-grey-950));
+}
+
+.rating-num-btn.selected,
+.rating-num-btn.selected:hover,
+.rating-num-btn.selected:focus {
+    background-color: hsl(var(--color-white));
+    color: hsl(var(--color-grey-950));
+}
+
+.error-message {
+    color: red;
+    font-size: 0.9rem;
+}
+
+.submit-btn {
+    font-family: inherit;
+    color: black;
+    font-size: 0.9rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    width: 100%;
+    padding-block: 0.6rem;
+    background-color: hsl(var(--color-orange));
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.submit-btn:hover, .submit-btn:focus {
+    background-color: hsl(var(--color-white));
+}
+
+/* --- */
+/* thanks section */
+/* --- */
+.thanks-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.thanks-img {
+    width: 150px;
+}
+
+.rating-selected-container {
+    background-color: hsl(var(--color-grey-500), 0.1);
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+}
+
+.rating-selected-text {
+    color: hsl(var(--color-orange), 0.7);
+}
+
+.text-thanks-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.text-thanks-container h1 {
+    font-size: 1.5rem;
+    letter-spacing: 0.7px;
+    text-align: center;
+}
+
+.text-thanks-container p {
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    line-height: 1.7em;
+    color: hsl(var(--color-white), 0.6);
+}

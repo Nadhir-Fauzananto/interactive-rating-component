@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="interactive rating component">
+        <link rel="icon" type="image/x-icon" href="./images/favicon-32x32.png">
+        <link rel="stylesheet" href="styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <title>Interactive Rating Component</title>
+    </head>
+    <body>
+        <main>
+            <section class="rating-section" id="rating-section">
+                <div class="star-icon-container">
+                    <img class="star-icon" src="./images/icon-star.svg" alt="orange star"/>
+                </div>
+                <div class="text-rating-container">
+                    <h1>How did we do?</h1>
+                    <p>
+                        Please let us know how we did with your support request.
+                        All feedback is appreciated to help us improve our offering.
+                    </p>
+                </div>
+                <ul class="rating-num-list" id="rating-num-list" role="radiogroup">
+                    <li class="rating-num"><button class="rating-num-btn" value="1" role="radio" aria-checked="false">1</button></li>
+                    <li class="rating-num"><button class="rating-num-btn" value="2" role="radio" aria-checked="false">2</button></li>
+                    <li class="rating-num"><button class="rating-num-btn" value="3" role="radio" aria-checked="false">3</button></li>
+                    <li class="rating-num"><button class="rating-num-btn" value="4" role="radio" aria-checked="false">4</button></li>
+                    <li class="rating-num"><button class="rating-num-btn" value="5" role="radio" aria-checked="false">5</button></li>
+                </ul>
+                <p class="error-message" id="error-message"></p>
+                <button class="submit-btn" id="submit-btn">Submit</button>
+            </section>
+            <section class="thanks-section hidden" id="thanks-section">
+                <img class="thanks-img" src="./images/illustration-thank-you.svg" alt="thank you image"/>
+                <div class="rating-selected-container">
+                    <p class="rating-selected-text">You selected <span class="rating-selected-num" id="rating-selected-num"></span> out of 5</p>
+                </div>
+                <div class="text-thanks-container">
+                    <h1>Thank you!</h1>
+                    <p>
+                        We appreciate you taking the time to give a rating.
+                        If you ever need more support, don't hesitate to get in touch!
+                    </p>
+                </div>
+            </section>  
+        </main>
+        <script type="module" src="script.js"></script>
+    </body>
+</html>
