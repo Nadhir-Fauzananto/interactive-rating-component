@@ -17,8 +17,7 @@ body {
     font-family: "Overpass", sans-serif;
     color: hsl(var(--color-white));
     background-color: hsl(var(--color-grey-950));
-    width: 100vw;
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;

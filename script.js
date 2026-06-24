@@ -1,4 +1,4 @@
-const ratingNumBtn = document.querySelectorAll('.rating-num-btn')
+const ratingNumBtns = document.querySelectorAll('.rating-num-btn')
 const ratingSelectedNum = document.getElementById('rating-selected-num')
 const submitBtn = document.getElementById('submit-btn')
 const ratingSection = document.getElementById('rating-section')
@@ -7,18 +7,18 @@ const errorMessage = document.getElementById('error-message')
 let ratingNum = ""
 
 function updateSelectedBtn(target) {
-    ratingNumBtn.forEach(item => {
+    ratingNumBtns.forEach(item => {
         if (item === target) {
             item.classList.add('selected')
-            item.ariaChecked = "true"
+            item.setAttribute("aria-checked", "true")
         } else {
             item.classList.remove('selected')
-            item.ariaChecked = "false"
+            item.setAttribute("aria-checked", "false")
         }
     })
 }
 
-ratingNumBtn.forEach(item => {
+ratingNumBtns.forEach(item => {
     item.addEventListener('click', () => {
         ratingNum = item.value
         ratingSelectedNum.textContent = ratingNum
